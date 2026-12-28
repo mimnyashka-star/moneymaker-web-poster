@@ -120,4 +120,5 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
   left: 43.7%;
   width: 12.7%;
 }
-.workshop__caption { width: 75.77%; margin-left: -.79%; }
+.workshop__caption { width: 44%; height: auto; flex: none; }
+
