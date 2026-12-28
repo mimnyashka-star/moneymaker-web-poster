@@ -7,9 +7,9 @@
 }
 @media (max-width: 650px) {
 
-  .workshop__compass { max-height: 45vw; }
   .folding { gap: 5vw 2vw; padding: 6vw 4vw; }
   .folding__object { max-height: 50vw; }
 }
+
 
 
