@@ -12,26 +12,13 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
   clip-path: inset(50%);
   white-space: nowrap;
 }
-.poster {
-  display: grid;
-  grid-template-rows: minmax(0, 1fr) 17%;
-  height: 100svh;
-}
-.hero {
-  display: grid;
-  grid-template-columns: 18.5% 5% minmax(0, 1fr) 5% 18.5%;
-  min-height: 0;
-}
-.eye { width: 92%; place-self: center; }
+.poster { display:flex; flex-direction:column; height:100svh; }
+.hero { display:flex; flex:1; min-height:0; }
+.eye { width: 92%;  }
 .coin-lane, .side-band, .bottom-band { overflow: hidden; }
 .coin-track { height: 200%; }
-.coin-cycle {
-  display: grid;
-  height: 50%;
-  grid-template-rows: repeat(4, minmax(0, 1fr));
-  align-items: center;
-}
-.coin-cycle img { width: 39%; max-height: 90%; margin-left: 12%; object-fit: contain; }
+.coin-cycle { display:flex; flex-direction:column; justify-content:space-around; align-items:flex-start; height:50%; }
+.coin-cycle img { width: 39%; max-height: 23%; margin-left: 12%; object-fit: contain; }
 .coin-cycle img:nth-child(even) { margin-left: 42%; width: 45%; }
 .side-band, .bottom-band { background: var(--ink); }
 .side-band { position: relative; display: flex; justify-content: center; }
@@ -59,8 +46,7 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
 /* The second and third scenes continue beneath the first viewport. */
 .workshop {
   position: relative;
-  display: grid;
-  grid-template-columns: 13% minmax(0, 1fr) 36%;
+  display: flex;
   align-items: center;
   gap: 2%;
   padding: 3vw;
@@ -72,7 +58,7 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
 .workshop__stamps { width: 100%; }
 .workshop__headline {
   align-self: stretch;
-  display: grid;
+  display: flex;
   align-content: center;
   gap: .18em;
   font-size: clamp(1.2rem, 4vw, 5rem);
@@ -81,7 +67,7 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
 }
 .workshop__headline span:nth-child(even) { color: transparent; -webkit-text-stroke: 1px var(--paper); }
 .workshop__caption {
-  grid-column: 2 / -1;
+  flex-basis: 100%;
   justify-self: center;
   text-transform: uppercase;
   font-size: clamp(1rem, 4vw, 5rem);
@@ -89,20 +75,19 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
 }
 .folding {
   position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  display: flex;
   align-items: center;
   gap: 3vw;
   padding: 5vw 8vw;
   min-height: 65vw;
   overflow: hidden;
 }
-.folding__headline { grid-column: 1 / -1; text-align: center; font-size: clamp(2rem, 8vw, 9rem); text-transform: uppercase; }
+.folding__headline { flex-basis: 100%; text-align: center; font-size: clamp(2rem, 8vw, 9rem); text-transform: uppercase; }
 .folding__object { position: relative; z-index: 1; width: 100%; max-height: 34vw; object-fit: contain; }
-.folding__ribbons { grid-column: 1 / -1; width: 100%; }
+.folding__ribbons { flex-basis: 100%; width: 100%; }
 
 .folding__ribbons {
-  display: grid;
+  display: flex;
   gap: .25em;
   overflow: hidden;
   background: var(--ink);
@@ -113,3 +98,19 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
 .folding__ribbons .bottom-track { padding-block: .2em; }
 .folding__ribbons .bottom-track:nth-child(2) { animation-direction: reverse; }
 
+
+.hero-ruble { position:absolute; width:38%; pointer-events:none; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-ruble { animation: blink 3.2s ease-in-out infinite; }
+}
+
+.hero-eye { position:relative; display:flex; align-items:center; justify-content:center; flex:1; min-width:0; }
+.coin-lane { flex:0 0 18.5%; }
+.side-band { flex:0 0 5%; }
+.bottom-band { flex:0 0 17%; }
+.workshop, .folding { flex-wrap:wrap; }
+.workshop__compass { width:13%; }
+.workshop__stamps { width:47%; }
+.workshop__headline { flex:1; flex-direction:column; justify-content:center; }
+.folding__object { width:calc((100% - 3vw) / 2); }
+.folding__ribbons { flex-direction:column; }

@@ -1,14 +1,15 @@
 @media (max-width: 650px) {
-  .poster { grid-template-rows: minmax(0, 1fr) 13%; }
-  .hero { grid-template-columns: 14% 8% minmax(0, 1fr) 8% 14%; }
+  .bottom-band { flex-basis:13%; }
+  .coin-lane { flex-basis:14%; } .side-band { flex-basis:8%; }
   .side-track { font-size: clamp(.875rem, 4vw, 1.5rem); }
   .coin-cycle img, .coin-cycle img:nth-child(even) { width: 68%; margin-inline: auto; }
   .bottom-band { font-size: 10vw; }
 }
 @media (max-width: 650px) {
-  .workshop { grid-template-columns: 13% minmax(0, 1fr) 35%; }
+
   .workshop__compass { max-height: 45vw; }
   .folding { gap: 5vw 2vw; padding: 6vw 4vw; }
   .folding__object { max-height: 50vw; }
 }
+
 
