@@ -55,4 +55,61 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
 .bottom-track, .bottom-cycle { display: flex; align-items: center; width: max-content; flex: none; }
 .bottom-cycle { gap: .45em; padding-inline-end: .45em; }
 .bottom-cycle img { width: 1.06em; height: 1.06em; object-fit: contain; rotate: -19deg; }
-.poster-continuation { min-height: 135svh; }
+
+/* The second and third scenes continue beneath the first viewport. */
+.workshop {
+  position: relative;
+  display: grid;
+  grid-template-columns: 13% minmax(0, 1fr) 36%;
+  align-items: center;
+  gap: 2%;
+  padding: 3vw;
+  min-height: 40vw;
+  border: clamp(4px, 1vw, 14px) solid var(--ink);
+  overflow: hidden;
+}
+.workshop__compass { width: 100%; max-height: 34vw; object-fit: contain; }
+.workshop__stamps { width: 100%; }
+.workshop__headline {
+  align-self: stretch;
+  display: grid;
+  align-content: center;
+  gap: .18em;
+  font-size: clamp(1.2rem, 4vw, 5rem);
+  line-height: .93;
+  text-transform: uppercase;
+}
+.workshop__headline span:nth-child(even) { color: transparent; -webkit-text-stroke: 1px var(--paper); }
+.workshop__caption {
+  grid-column: 2 / -1;
+  justify-self: center;
+  text-transform: uppercase;
+  font-size: clamp(1rem, 4vw, 5rem);
+  text-align: center;
+}
+.folding {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 3vw;
+  padding: 5vw 8vw;
+  min-height: 65vw;
+  overflow: hidden;
+}
+.folding__headline { grid-column: 1 / -1; text-align: center; font-size: clamp(2rem, 8vw, 9rem); text-transform: uppercase; }
+.folding__object { position: relative; z-index: 1; width: 100%; max-height: 34vw; object-fit: contain; }
+.folding__ribbons { grid-column: 1 / -1; width: 100%; }
+
+.folding__ribbons {
+  display: grid;
+  gap: .25em;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: clamp(.9rem, 3.5vw, 3.5rem);
+  text-transform: uppercase;
+}
+.folding__ribbons .bottom-track { padding-block: .2em; }
+.folding__ribbons .bottom-track:nth-child(2) { animation-direction: reverse; }
+
