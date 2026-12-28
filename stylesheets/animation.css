@@ -1,0 +1,23 @@
+@keyframes coin-fall {
+  from { transform: translateY(-50%); }
+  to { transform: translateY(0); }
+}
+@keyframes side-scroll {
+  to { transform: translateY(-33.333333%); }
+}
+@keyframes bottom-scroll {
+  to { transform: translateX(-33.333333%); }
+}
+.coin-track { animation: coin-fall 4s linear infinite; }
+.coin-lane--right .coin-track { animation-direction: reverse; }
+.side-track { animation: side-scroll 10s linear infinite; }
+.side-band--right .side-track { animation-name: side-scroll; }
+@keyframes blink {
+  0%, 87%, 96%, 100% { transform: scaleY(1); }
+  92% { transform: scaleY(.045); }
+}
+.eye { animation: blink 3.2s ease-in-out infinite; }
+.bottom-track { animation: bottom-scroll 9s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .coin-track, .side-track, .eye, .bottom-track { animation: none; }
+}

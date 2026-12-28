@@ -1,0 +1,58 @@
+:root {
+  --red: #a81f14;
+  --ink: #171413;
+  --paper: #f8ecdc;
+}
+body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poster-font); }
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.poster {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) 17%;
+  height: 100svh;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 18.5% 5% minmax(0, 1fr) 5% 18.5%;
+  min-height: 0;
+}
+.eye { width: 92%; place-self: center; }
+.coin-lane, .side-band, .bottom-band { overflow: hidden; }
+.coin-track { height: 200%; }
+.coin-cycle {
+  display: grid;
+  height: 50%;
+  grid-template-rows: repeat(4, minmax(0, 1fr));
+  align-items: center;
+}
+.coin-cycle img { width: 39%; max-height: 90%; margin-left: 12%; object-fit: contain; }
+.coin-cycle img:nth-child(even) { margin-left: 42%; width: 45%; }
+.side-band, .bottom-band { background: var(--ink); }
+.side-band { position: relative; display: flex; justify-content: center; }
+.side-track {
+  display: flex;
+  width: max-content;
+  height: max-content;
+  writing-mode: vertical-rl;
+  white-space: nowrap;
+  font-size: clamp(.75rem, 2.6vw, 3.5rem);
+}
+.side-track span { padding-block: .06em; padding-inline-end: 1.25em; }
+.side-band--right .side-track { position: absolute; bottom: 0; rotate: 180deg; }
+.bottom-band {
+  display: flex;
+  align-items: center;
+  font-size: min(7vw, 11svh);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.bottom-track, .bottom-cycle { display: flex; align-items: center; width: max-content; flex: none; }
+.bottom-cycle { gap: .45em; padding-inline-end: .45em; }
+.bottom-cycle img { width: 1.06em; height: 1.06em; object-fit: contain; rotate: -19deg; }
+.poster-continuation { min-height: 135svh; }

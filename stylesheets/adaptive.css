@@ -1,0 +1,7 @@
+@media (max-width: 650px) {
+  .poster { grid-template-rows: minmax(0, 1fr) 13%; }
+  .hero { grid-template-columns: 14% 8% minmax(0, 1fr) 8% 14%; }
+  .side-track { font-size: clamp(.875rem, 4vw, 1.5rem); }
+  .coin-cycle img, .coin-cycle img:nth-child(even) { width: 68%; margin-inline: auto; }
+  .bottom-band { font-size: 10vw; }
+}
