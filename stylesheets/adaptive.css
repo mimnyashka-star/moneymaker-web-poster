@@ -1,3 +1,28 @@
+@media (min-width: 651px) and (max-width: 1194px) {
+  .coin-lane { flex-basis: 17%; }
+  .side-band { flex-basis: 6%; }
+  .side-track { font-size: clamp(1.125rem, 3vw, 2.25rem); }
+  .bottom-band {
+    flex-basis: 15%;
+    font-size: min(8vw, 10svh);
+  }
+  .coin-cycle img { width: 49%; margin-left: 8%; }
+  .coin-cycle img:nth-child(even) { width: 53%; margin-left: 39%; }
+}
+
+@media (min-width: 651px) and (max-width: 1194px) and (orientation: portrait) {
+  .hero-eye .eye { width: 96%; }
+  .bottom-band { flex-basis: 11%; }
+
+  section.folding { aspect-ratio: 1280 / 1030; }
+  .folding__art--cube { --asset-top: 7cqw; }
+  .folding__art--crane { --asset-top: 4cqw; }
+  .folding__art--boat { --asset-top: 33cqw; }
+  .folding__art--ribbons { --asset-top: 35cqw; }
+  .folding .folding__art--ribbons img { height: 40cqw; }
+  .folding__art--calipers { --asset-top: 56cqw; }
+}
+
 @media (max-width: 650px) {
   .bottom-band { flex-basis:13%; }
   .coin-lane { flex-basis:14%; } .side-band { flex-basis:8%; }
@@ -5,8 +30,3 @@
   .coin-cycle img, .coin-cycle img:nth-child(even) { width: 68%; margin-inline: auto; }
   .bottom-band { font-size: 10vw; }
 }
-
-
-
-
-
