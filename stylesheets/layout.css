@@ -44,30 +44,7 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
 .bottom-cycle img { width: 1.06em; height: 1.06em; object-fit: contain; rotate: -19deg; }
 
 /* The second and third scenes continue beneath the first viewport. */
-.folding {
-  position: relative;
-  display: flex;
-  align-items: center;
-  gap: 3vw;
-  padding: 5vw 8vw;
-  min-height: 65vw;
-  overflow: hidden;
-}
-.folding__headline { flex-basis: 100%; text-align: center; font-size: clamp(2rem, 8vw, 9rem); text-transform: uppercase; }
-.folding__object { position: relative; z-index: 1; width: 100%; max-height: 34vw; object-fit: contain; }
-.folding__ribbons { flex-basis: 100%; width: 100%; }
 
-.folding__ribbons {
-  display: flex;
-  gap: .25em;
-  overflow: hidden;
-  background: var(--ink);
-  color: var(--paper);
-  font-size: clamp(.9rem, 3.5vw, 3.5rem);
-  text-transform: uppercase;
-}
-.folding__ribbons .bottom-track { padding-block: .2em; }
-.folding__ribbons .bottom-track:nth-child(2) { animation-direction: reverse; }
 
 
 .hero-ruble { position:absolute; width:38%; pointer-events:none; }
@@ -79,9 +56,6 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
 .coin-lane { flex:0 0 18.5%; }
 .side-band { flex:0 0 5%; }
 .bottom-band { flex:0 0 17%; }
-.folding { flex-wrap:wrap; }
-.folding__object { width:calc((100% - 3vw) / 2); }
-.folding__ribbons { flex-direction:column; }
 
 .workshop {
   display: flex;
