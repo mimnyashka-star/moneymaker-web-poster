@@ -114,7 +114,7 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
   padding-top: 2.5%;
 }
 .workshop__stamps {
-  --stamp-cut: 73%;
+  --stamp-cut: 67%;
   position: relative;
   width: 57.81%;
   align-self: flex-start;
