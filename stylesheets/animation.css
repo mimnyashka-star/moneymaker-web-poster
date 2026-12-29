@@ -18,7 +18,7 @@
 }
 .eye { animation: blink 3.2s ease-in-out infinite; }
 .bottom-track { animation: bottom-scroll 9s linear infinite; }
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+@media (prefers-reduced-motion: no-preference) {
   .bottom-band:hover > .bottom-track { animation-direction: reverse; }
 }
 @media (prefers-reduced-motion: reduce) {
