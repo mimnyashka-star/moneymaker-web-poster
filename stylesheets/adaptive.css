@@ -5,11 +5,8 @@
   .coin-cycle img, .coin-cycle img:nth-child(even) { width: 68%; margin-inline: auto; }
   .bottom-band { font-size: 10vw; }
 }
-@media (max-width: 650px) {
 
-  .folding { gap: 5vw 2vw; padding: 6vw 4vw; }
-  .folding__object { max-height: 50vw; }
-}
+
 
 
 
