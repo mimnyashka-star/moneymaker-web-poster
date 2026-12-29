@@ -155,8 +155,10 @@ section.folding {
   margin: 0 0 0 var(--asset-left, 0%);
 }
 
+.folding .folding__art--thread img { height: 46.8cqw; }
+
 .folding__art--thread {
-  --asset-width: 115%;
+  --asset-width: 130%;
   --asset-top: -2cqw;
   --asset-left: -5%;
 }
@@ -177,7 +179,7 @@ section.folding {
 .folding__art--crane {
   --asset-width: 27.66%;
   --asset-top: .55cqw;
-  --asset-left: 50.70%;
+  --asset-left: 59%;
 }
 
 .folding__art--crane img {
@@ -219,7 +221,7 @@ section.folding {
 
 .folding__art--calipers {
   --asset-width: 44.5%;
-  --asset-top: 44.5cqw;
+  --asset-top: 46cqw;
   --asset-left: 101.35%;
 }
 
