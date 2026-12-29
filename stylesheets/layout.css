@@ -122,3 +122,97 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
   --stamp-hit-left: 64%;
   --stamp-hit-right: 12%;
 }
+
+section.folding {
+  position: relative;
+  display: flex;
+  flex-flow: column nowrap;
+  container-type: inline-size;
+  width: 100%;
+  min-height: 0;
+  aspect-ratio: 1280 / 886;
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+  background: #911b12;
+}
+
+.folding .folding__art {
+  position: relative;
+  top: var(--asset-top);
+  display: flex;
+  flex: 0 0 0;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 0;
+}
+
+.folding .folding__art img {
+  flex: 0 0 auto;
+  width: var(--asset-width);
+  max-width: none;
+  height: auto;
+  margin: 0 0 0 var(--asset-left, 0%);
+}
+
+.folding__art--thread {
+  --asset-width: 108%;
+  --asset-top: -2cqw;
+  --asset-left: -5%;
+}
+
+.folding__art--title {
+  z-index: 2;
+  --asset-width: 29.30%;
+  --asset-top: 1.8cqw;
+  --asset-left: 2.5%;
+}
+
+.folding__art--cube {
+  --asset-width: 30.69%;
+  --asset-top: -.39cqw;
+  --asset-left: 23.67%;
+}
+
+.folding__art--crane {
+  --asset-width: 27.66%;
+  --asset-top: .55cqw;
+  --asset-left: 50.70%;
+}
+
+.folding__art--crane img {
+  filter: saturate(.07) drop-shadow(0 2.34cqw 1.56cqw rgb(0 0 0 / 25%));
+}
+
+.folding .folding__art--ribbons img { height: 36.1cqw; }
+
+.folding__art--ribbons {
+  --asset-width: 100%;
+  --asset-top: 27cqw;
+}
+
+.folding__art--boat {
+  --asset-width: 36.77%;
+  --asset-top: 17.55cqw;
+  --asset-left: 34.45%;
+}
+
+.folding__art--boat img {
+  filter: drop-shadow(0 .6cqw .8cqw rgb(0 0 0 / 30%));
+}
+
+.folding .folding__ticker {
+  z-index: 3;
+  position: relative;
+  display: flex;
+  flex: 0 0 auto;
+  margin-top: auto;
+  overflow: hidden;
+  background: var(--ink);
+}
+
+.folding .folding__ticker img {
+  flex: 0 0 auto;
+  width: 90cqw;
+  max-width: none;
+}
