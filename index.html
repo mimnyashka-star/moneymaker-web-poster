@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MoneyMaker — дизайн монет и купюр</title>
-  <link rel="stylesheet" href="stylesheets/style.css?v=stamps3">
+  <link rel="stylesheet" href="stylesheets/style.css?v=stamp-click">
 </head>
 <body>
   <main>
@@ -48,9 +48,13 @@
       <img class="workshop__lettering" src="images/workshop-lettering.svg" alt="">
       <div class="workshop__center">
         <div class="workshop__tools">
-          <div class="workshop__stamps">
+          <div class="workshop__stamps" role="group" aria-label="Поставить оттиск">
+            <input class="stamp-trigger stamp-trigger--a" id="stamp-a" type="radio" name="stamp-press" aria-label="Поставить оттиск">
+            <input class="stamp-trigger stamp-trigger--b" id="stamp-b" type="radio" name="stamp-press" aria-label="Повторить оттиск">
             <img class="workshop__banknotes" src="images/stamps.svg" alt="Два штампа над купюрами">
             <img class="workshop__stamp-heads" src="images/stamps.svg" alt="">
+            <label class="stamp-hit stamp-hit--a" for="stamp-a"></label>
+            <label class="stamp-hit stamp-hit--b" for="stamp-b"></label>
           </div>
           <img class="workshop__compass" src="images/compass_turn.gif" alt="Вращающийся циркуль">
         </div>

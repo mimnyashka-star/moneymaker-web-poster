@@ -24,15 +24,40 @@
 
 .workshop__stamps, .workshop__banknotes { animation: none; }
 
-@keyframes stamp-press {
-  0%, 20%, 100% { transform: translateY(0); }
-  10% { transform: translateY(4%); }
-}
+
 @keyframes compass-sway {
   0%, 100% { transform: rotate(-3deg); }
   50% { transform: rotate(3deg); }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .workshop__stamp-heads { animation: stamp-press 3s ease-in-out infinite; }
+
   .workshop__compass { animation: compass-sway 4s ease-in-out infinite; }
+}
+
+.stamp-trigger {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+}
+.stamp-hit {
+  position: absolute;
+  inset: 0 0 calc(100% - var(--stamp-cut));
+  z-index: 1;
+  cursor: pointer;
+}
+.stamp-hit--b,
+.stamp-trigger--a:checked ~ .stamp-hit--a { display: none; }
+.stamp-trigger--a:checked ~ .stamp-hit--b { display: block; }
+.stamp-trigger:focus-visible ~ .stamp-hit { outline: 2px solid var(--paper); }
+
+@keyframes stamp-press-a {
+  50% { transform: translateY(6%); }
+}
+@keyframes stamp-press-b {
+  50% { transform: translateY(6%); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .stamp-trigger--a:checked ~ .workshop__stamp-heads { animation: stamp-press-a .45s ease-in-out; }
+  .stamp-trigger--b:checked ~ .workshop__stamp-heads { animation: stamp-press-b .45s ease-in-out; }
 }
