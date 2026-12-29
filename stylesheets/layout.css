@@ -216,3 +216,14 @@ section.folding {
   width: 90cqw;
   max-width: none;
 }
+
+.folding__art--calipers {
+  --asset-width: 44.5%;
+  --asset-top: 44.5cqw;
+  --asset-left: 101.35%;
+}
+
+.folding__art--calipers img {
+  transform-origin: top left;
+  transform: rotate(123deg);
+}
