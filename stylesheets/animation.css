@@ -22,6 +22,8 @@
   .coin-track, .side-track, .eye, .bottom-track { animation: none; }
 }
 
+.workshop__stamps, .workshop__banknotes { animation: none; }
+
 @keyframes stamp-press {
   0%, 20%, 100% { transform: translateY(0); }
   10% { transform: translateY(4%); }

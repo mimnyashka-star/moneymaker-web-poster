@@ -1,5 +1,5 @@
 @import "reset.css";
 @import "fonts.css";
-@import "layout.css";
+@import "layout.css?v=stamps2";
 @import "adaptive.css";
-@import "animation.css";
+@import "animation.css?v=stamps2";
