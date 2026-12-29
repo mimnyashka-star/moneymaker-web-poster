@@ -42,7 +42,8 @@
 }
 .stamp-hit {
   position: absolute;
-  inset: 0 0 calc(100% - var(--stamp-cut));
+  inset: 0 var(--stamp-hit-right) calc(100% - var(--stamp-cut)) var(--stamp-hit-left);
+  pointer-events: auto;
   z-index: 1;
   cursor: pointer;
 }

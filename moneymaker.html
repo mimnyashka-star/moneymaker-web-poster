@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MoneyMaker — дизайн монет и купюр</title>
-  <link rel="stylesheet" href="stylesheets/style.css?v=stamp-click">
+  <link rel="stylesheet" href="stylesheets/style.css?v=stamp-separate">
 </head>
 <body>
   <main>
@@ -48,13 +48,22 @@
       <img class="workshop__lettering" src="images/workshop-lettering.svg" alt="">
       <div class="workshop__center">
         <div class="workshop__tools">
-          <div class="workshop__stamps" role="group" aria-label="Поставить оттиск">
-            <input class="stamp-trigger stamp-trigger--a" id="stamp-a" type="radio" name="stamp-press" aria-label="Поставить оттиск">
-            <input class="stamp-trigger stamp-trigger--b" id="stamp-b" type="radio" name="stamp-press" aria-label="Повторить оттиск">
-            <img class="workshop__banknotes" src="images/stamps.svg" alt="Два штампа над купюрами">
-            <img class="workshop__stamp-heads" src="images/stamps.svg" alt="">
-            <label class="stamp-hit stamp-hit--a" for="stamp-a"></label>
-            <label class="stamp-hit stamp-hit--b" for="stamp-b"></label>
+          <div class="workshop__stamps">
+            <img class="workshop__banknotes" src="images/stamps.svg" alt="Две купюры">
+            <div class="workshop__stamp workshop__stamp--left" role="group" aria-label="Левый штамп">
+              <input class="stamp-trigger stamp-trigger--a" id="stamp-left-a" type="radio" name="stamp-left" aria-label="Нажать левый штамп">
+              <input class="stamp-trigger stamp-trigger--b" id="stamp-left-b" type="radio" name="stamp-left" aria-label="Повторить левый оттиск">
+              <img class="workshop__stamp-heads" src="images/stamps.svg" alt="">
+              <label class="stamp-hit stamp-hit--a" for="stamp-left-a"></label>
+              <label class="stamp-hit stamp-hit--b" for="stamp-left-b"></label>
+            </div>
+            <div class="workshop__stamp workshop__stamp--right" role="group" aria-label="Правый штамп">
+              <input class="stamp-trigger stamp-trigger--a" id="stamp-right-a" type="radio" name="stamp-right" aria-label="Нажать правый штамп">
+              <input class="stamp-trigger stamp-trigger--b" id="stamp-right-b" type="radio" name="stamp-right" aria-label="Повторить правый оттиск">
+              <img class="workshop__stamp-heads" src="images/stamps.svg" alt="">
+              <label class="stamp-hit stamp-hit--a" for="stamp-right-a"></label>
+              <label class="stamp-hit stamp-hit--b" for="stamp-right-b"></label>
+            </div>
           </div>
           <img class="workshop__compass" src="images/compass_turn.gif" alt="Вращающийся циркуль">
         </div>

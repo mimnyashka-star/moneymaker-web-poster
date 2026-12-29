@@ -125,7 +125,7 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
 .workshop__stamp-heads {
   position: absolute;
   inset: 0;
-  clip-path: inset(0 0 calc(100% - var(--stamp-cut)));
+  clip-path: inset(0 var(--stamp-clip-right, 0%) calc(100% - var(--stamp-cut)) var(--stamp-clip-left, 0%));
 }
 .workshop__compass {
   position: absolute;
@@ -136,3 +136,15 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
 .workshop__caption { width: 44%; height: auto; flex: none; transform: translateY(-22%); }
 
 
+
+.workshop__stamp { position: absolute; inset: 0; pointer-events: none; }
+.workshop__stamp--left {
+  --stamp-clip-right: 50%;
+  --stamp-hit-left: 12%;
+  --stamp-hit-right: 64%;
+}
+.workshop__stamp--right {
+  --stamp-clip-left: 50%;
+  --stamp-hit-left: 64%;
+  --stamp-hit-right: 12%;
+}
