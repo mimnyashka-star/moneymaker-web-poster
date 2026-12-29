@@ -1,5 +1,5 @@
 @import "reset.css";
 @import "fonts.css";
 @import "layout.css?v=ribbon-edge";
-@import "adaptive.css?v=mobile-320";
+@import "adaptive.css?v=mobile-320-layout";
 @import "animation.css?v=ticker-hover";

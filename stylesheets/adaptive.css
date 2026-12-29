@@ -66,12 +66,12 @@
     box-shadow: inset 0 0 0 2.5vw var(--ink);
   }
   .workshop__lettering {
-    top: -52%;
+    top: 35%;
     left: -45%;
     width: 190%;
     max-width: none;
     clip-path: inset(0 79% 0 0);
-    transform: rotate(-90deg);
+    transform: rotate(90deg);
   }
   .workshop__center { justify-content: flex-end; padding-bottom: 3%; }
   .workshop__tools {
@@ -119,7 +119,7 @@
   }
   .workshop__caption { width: 91%; transform: none; }
 
-  section.folding { aspect-ratio: 320 / 550; }
+  section.folding { aspect-ratio: 320 / 570; }
   .folding__art--title { --asset-width: 42%; --asset-top: 5cqw; --asset-left: 4%; }
   .folding__art--cube { --asset-width: 45%; --asset-top: 7cqw; --asset-left: 51%; }
   .folding__art--crane { --asset-width: 52%; --asset-top: 54cqw; --asset-left: 47%; }
@@ -128,6 +128,6 @@
   .folding .folding__art--thread img { height: 70cqw; }
   .folding__art--ribbons { --asset-top: 99cqw; }
   .folding .folding__art--ribbons img { height: 67cqw; }
-  .folding__art--calipers { --asset-width: 74%; --asset-top: 126cqw; --asset-left: 80%; }
+  .folding__art--calipers { --asset-width: 64%; --asset-top: 147cqw; --asset-left: 85%; }
   .folding .folding__ticker img { width: 145cqw; }
 }
