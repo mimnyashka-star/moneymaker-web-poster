@@ -43,7 +43,6 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
 .bottom-cycle { gap: .45em; padding-inline-end: .45em; }
 .bottom-cycle img { width: 1.06em; height: 1.06em; object-fit: contain; rotate: -19deg; }
 
-/* The second and third scenes continue beneath the first viewport. */
 
 
 
