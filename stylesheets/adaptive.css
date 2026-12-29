@@ -24,9 +24,110 @@
 }
 
 @media (max-width: 650px) {
-  .bottom-band { flex-basis:13%; }
-  .coin-lane { flex-basis:14%; } .side-band { flex-basis:8%; }
-  .side-track { font-size: clamp(.875rem, 4vw, 1.5rem); }
-  .coin-cycle img, .coin-cycle img:nth-child(even) { width: 68%; margin-inline: auto; }
-  .bottom-band { font-size: 10vw; }
+  .poster { height: auto; }
+  .hero {
+    position: relative;
+    flex: none;
+    aspect-ratio: 320 / 470;
+  }
+  .hero-eye { order: 2; }
+  .hero-eye .eye { width: 95%; }
+  .hero-ruble { width: 42%; }
+  .side-band { flex-basis: 9%; }
+  .side-band--left { order: 1; }
+  .side-band--right { order: 3; }
+  .side-track { font-size: 4.5vw; }
+  .side-track span { padding-inline-end: 2em; }
+  .coin-lane {
+    position: absolute;
+    left: 9%;
+    right: 9%;
+    height: 35%;
+  }
+  .coin-lane--left { top: 0; }
+  .coin-lane--right { bottom: 0; }
+  .coin-cycle { flex-flow: row wrap; align-items: center; }
+  .coin-cycle img,
+  .coin-cycle img:nth-child(even) {
+    flex: 0 0 36%;
+    width: 36%;
+    height: 37%;
+    max-height: none;
+    margin: 0;
+  }
+  .bottom-band {
+    flex: none;
+    height: 22vw;
+    font-size: 7.2vw;
+  }
+
+  .workshop {
+    aspect-ratio: 320 / 550;
+    box-shadow: inset 0 0 0 2.5vw var(--ink);
+  }
+  .workshop__lettering {
+    top: -52%;
+    left: -45%;
+    width: 190%;
+    max-width: none;
+    clip-path: inset(0 79% 0 0);
+    transform: rotate(-90deg);
+  }
+  .workshop__center { justify-content: flex-end; padding-bottom: 3%; }
+  .workshop__tools {
+    height: 61%;
+    padding-top: 0;
+    align-items: center;
+    justify-content: space-evenly;
+  }
+  .workshop__compass {
+    position: static;
+    order: -1;
+    width: 31%;
+  }
+  .workshop__stamps {
+    display: flex;
+    flex-direction: column;
+    width: 38%;
+    align-self: center;
+    margin: 0;
+  }
+  .workshop__banknotes { position: absolute; visibility: hidden; }
+  .workshop__stamp {
+    position: relative;
+    inset: auto;
+    aspect-ratio: 370 / 412;
+    overflow: hidden;
+  }
+  .workshop__stamp::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 200%;
+    background: url("../images/stamps.svg") center / 100% 100% no-repeat;
+    clip-path: inset(var(--stamp-cut) 0 0);
+  }
+  .workshop__stamp .workshop__stamp-heads {
+    width: 200%;
+    max-width: none;
+  }
+  .workshop__stamp--right::before,
+  .workshop__stamp--right .workshop__stamp-heads { left: -100%; }
+  .workshop__stamp {
+    --stamp-hit-left: 22%;
+    --stamp-hit-right: 22%;
+  }
+  .workshop__caption { width: 91%; transform: none; }
+
+  section.folding { aspect-ratio: 320 / 550; }
+  .folding__art--title { --asset-width: 42%; --asset-top: 5cqw; --asset-left: 4%; }
+  .folding__art--cube { --asset-width: 45%; --asset-top: 7cqw; --asset-left: 51%; }
+  .folding__art--crane { --asset-width: 52%; --asset-top: 54cqw; --asset-left: 47%; }
+  .folding__art--boat { --asset-width: 78%; --asset-top: 94cqw; --asset-left: 12%; }
+  .folding__art--thread { --asset-top: 38cqw; }
+  .folding .folding__art--thread img { height: 70cqw; }
+  .folding__art--ribbons { --asset-top: 99cqw; }
+  .folding .folding__art--ribbons img { height: 67cqw; }
+  .folding__art--calipers { --asset-width: 74%; --asset-top: 126cqw; --asset-left: 80%; }
+  .folding .folding__ticker img { width: 145cqw; }
 }
