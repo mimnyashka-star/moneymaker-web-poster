@@ -31,6 +31,6 @@
   50% { transform: rotate(3deg); }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .workshop__stamps { animation: stamp-press 3s ease-in-out infinite; }
+  .workshop__stamp-heads { animation: stamp-press 3s ease-in-out infinite; }
   .workshop__compass { animation: compass-sway 4s ease-in-out infinite; }
 }

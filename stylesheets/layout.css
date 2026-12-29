@@ -113,7 +113,20 @@ body { background: var(--red); color: var(--paper); font: 700 1rem/1 var(--poste
   height: 84.8%;
   padding-top: 2.5%;
 }
-.workshop__stamps { width: 57.81%; align-self: flex-start; margin-right: .94%; }
+.workshop__stamps {
+  --stamp-cut: 73%;
+  position: relative;
+  width: 57.81%;
+  align-self: flex-start;
+  margin-right: .94%;
+}
+.workshop__stamps img { width: 100%; }
+.workshop__banknotes { clip-path: inset(var(--stamp-cut) 0 0); }
+.workshop__stamp-heads {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 0 calc(100% - var(--stamp-cut)));
+}
 .workshop__compass {
   position: absolute;
   top: 1.7%;
